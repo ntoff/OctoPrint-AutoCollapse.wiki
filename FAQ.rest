@@ -6,3 +6,5 @@
 |
 | **Q: I've expanded the files accordion to load a file, why didn't it automatically contract again?**
 | A: This plugin only automatically shrinks the files menu after the initial page load, similar to the way the connection accordion only automatically contracts once a connection is established. Manually expanding the accordion will not reset the timer, it is assumed anyone expanding the files menu wishes to interact with it and will contract it again manually when they're finished.
+|
+| Also, hovering over the files accordion during the initial timeout will cancel the timer since it is assumed if the mouse cursor is over the files accordion, the user is attempting to interact with it and automatically hiding it during interaction would be bad.
