@@ -1,3 +1,3 @@
 Welcome to the OctoPrint-AutoCollapse wiki!
 
-[FAQ](../FAQ)
+[FAQ](FAQ)
